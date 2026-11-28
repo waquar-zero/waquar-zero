@@ -19,7 +19,7 @@ mehh
 ## Signals
 
 <table>
-<tr><td align="center"><b>6</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>79</b><br/><sub>contributions</sub></td></tr>
+<tr><td align="center"><b>10</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>172</b><br/><sub>contributions</sub></td></tr>
 </table>
 
 ## Projects
